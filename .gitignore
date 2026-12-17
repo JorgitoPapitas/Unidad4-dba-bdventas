@@ -1,0 +1,4 @@
+# Los respaldos pesados no se suben; sí se sube la bitácora
+respaldos/*.dump
+respaldos/mongo_*/
+respaldos/*.archive
